@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #fc4c00;
+  --primary-light: #ff6e2e;
+  --primary-dark: #c43a00;
+  --white: #ffffff;
+  --bg-main: #ffffff;
+  --text-main: #1a1a1a;
+  --text-muted: #666666;
+  --border: #eeeeee;
+
+  /* 8px Grid System */
+  --spacing-1: 8px;
+  --spacing-2: 16px;
+  --spacing-3: 24px;
+  --spacing-4: 32px;
+  --spacing-5: 40px;
+  --spacing-6: 48px;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-white text-[#1a1a1a] font-sans antialiased;
+  }
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.onduwa-shadow {
+  box-shadow: 0 4px 20px rgba(252, 76, 0, 0.08);
+}
+
+.onduwa-card-hover {
+  @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+}
